@@ -1,5 +1,4 @@
-# Demand
-## Problem Description And Context
+# Problem Description And Context
 
 Over the last 20 years, electron microscopy has developed from a technique that provides magnified images to become a complex ultra-high resolution analytical tool. Data sets are no longer single qualitative images, but collections of quantitative multi-channel signals. Image forming conditions are changed in a controlled manner and dynamic experiments are performed within the microscope while recording a stream of data that is then analysed to extract information about the sample.
 
@@ -9,7 +8,7 @@ Currently, the software landscape for electron microscopy is split into three ca
 
 Recently, pixelated detectors have been developed for scanning transmission electron microscopy (STEM) with resolutions of 256 × 256 pixels and better, frame rates above 1000 frames per second, and exceptional dynamic range and radiation hardness. For the first time, such detectors allow efficient capture of a complete frame of the scattered beam intensity for each scanned pixel. Such novel pixelated detectors have been used to measure nanoscale electromagnetic fields, ptychography for mapping the structural properties of materials at both nm resolution and atomic resolution. However, software support for these detectors is still in its infancy, with image capture and very basic analysis capabilities provided by the detector vendors, and one-off experimental data analysis scripts developed by individual users, including our own institute. The goal of the VIDEO project is to combine these efforts and create full software support for pixelated STEM as a starting point for a fully open, interoperable and standardized software platform for electron microscopy.
 
-## Current Solutions
+# Current Solutions
 
 The current software landscape makes it very difficult to create interoperable solutions, both for vendors and for users. Vendors are currently reluctant to open the interfaces to their products because they see this as a method to keep competitors out. Code written by scientists for individual research projects does not always meet the quality and professional support requirements necessary for production-quality systems and may be released under incompatible licenses. 
 
@@ -17,7 +16,7 @@ Automated workflows for electron microscopy are particularly difficult to implem
 
 Furthermore, Open Science requires that the data and metadata generated in experiments can be accessed and re-analysed in a reproducible manner. To achieve this goal, data formats need to be standardized and open, and the processing algorithms must be documented and accessible, ideally in the form of Open Source so that the processing steps between raw data and result can be reproduced and analysed in appropriate detail. The undocumented file formats and Closed Source nature of current software for electron microscopy are a major obstacle to the advancement of electron microscopy and its practical applications.
 
-## Benefits Of New Solution
+# Benefits Of New Solution
 
 Electron microscopy is one of the fundamental analytical tools for science and technology in both industry and academia, with tens of thousands of instruments around the globe. Almost any transmission electron microscope can be upgraded with the detectors and software for pixelated STEM, thereby greatly enhancing the capabilities and useful life of older instruments. A strong platform for software development is particularly important for the success of pixelated STEM because software is essentially taking over the function of electron lenses; innovation will therefore be driven by improvements of the software.
 
