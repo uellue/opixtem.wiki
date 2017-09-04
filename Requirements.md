@@ -1,6 +1,6 @@
 # [[Use Scenarios]]
 
-[[Use Scenarios|See there!]]
+[[See there!|Use Scenarios]]
 
 # Demand uncertainties
 
