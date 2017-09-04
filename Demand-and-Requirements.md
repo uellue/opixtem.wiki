@@ -31,33 +31,22 @@ The greatest driver for any successful Open Source project is the demand from us
 
 Table 1: Overview of immediate benefits of collaborative Open Source projects
 
-| Feature     | Stakeholder | Benefits |
-| ---         | ---         | ---      |
-| Open Source | Scientific users | ++Full control over experiments.
-- ++Unrestricted modification and publication of code and data.
-- ++Free redistribution of novel methods for maximum impact.
-- ++Partners with less funding are able to participate.
- |
-
-
-|   | Commercial users |
-- ++Free to optimize and extend for own use and integration.
- |
-|   | Hardware and software vendors |
-- ++Lower entry barrier and shorter time-to-market.
-- ++Lower development and support cost for application software.
-- ++Building on existing code with a focus on improvements.
- |
-|   | Funding agencies |
-- ++Lower license costs for funded users.
-- ++Funded work is freely available, thereby maximizing impact.
- |
-| Collaborative development | All stakeholders |
-- ++Developments are tailored to the needs of stakeholders.
-- ++Diverse partners bring a broad portfolio of expertise.
-- ++Development, support and maintenance on many shoulders.
-- ++Pooling of resources instead of re-inventing the wheel.
- |
+| Feature     | Stakeholder                   | Benefits |
+| ---         | ---                           | ---      |
+| Open Source | Scientific users              | ++Full control over experiments.
+|             |                               | ++Unrestricted modification and publication of code and data.
+|             |                               | ++Free redistribution of novel methods for maximum impact.
+|             |                               | ++Partners with less funding are able to participate.
+|             | Commercial users              | ++Free to optimize and extend for own use and integration.
+|             | Hardware and software vendors | ++Lower entry barrier and shorter time-to-market.
+|             |                               | ++Lower development and support cost for application software.
+|             |                               | ++Building on existing code with a focus on improvements.
+|             | Funding agencies              | ++Lower license costs for funded users.
+|             |                               | ++Funded work is freely available, thereby maximizing impact.
+| Collaborative development | All stakeholders | ++Developments are tailored to the needs of stakeholders.
+|                           |                  | ++Diverse partners bring a broad portfolio of expertise.
+|                           |                  | ++Development, support and maintenance on many shoulders.
+|                           |                  | ++Pooling of resources instead of re-inventing the wheel. |
 
 
 # Requirements
