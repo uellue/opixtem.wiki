@@ -31,14 +31,15 @@ The greatest driver for any successful Open Source project is the demand from us
 
 Table 1: Overview of immediate benefits of collaborative Open Source projects
 
-| Feature | Stakeholder | Benefits |
-| --- | --- | --- |
-| Open Source | Scientific users |
-- ++Full control over experiments.
+| Feature     | Stakeholder | Benefits |
+| ---         | ---         | ---      |
+| Open Source | Scientific users | ++Full control over experiments.
 - ++Unrestricted modification and publication of code and data.
 - ++Free redistribution of novel methods for maximum impact.
 - ++Partners with less funding are able to participate.
  |
+
+
 |   | Commercial users |
 - ++Free to optimize and extend for own use and integration.
  |
