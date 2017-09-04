@@ -38,7 +38,7 @@ Analysis algorithms are tested against simulated pixelated STEM data.
 
 The acquisition and control systems can in major parts be developed and tested without access to a TEM in order to make development more efficient and flexible.  Needs some kind of dummy instruments / dummy detectors?
 
-### Modules and re-use
+# Modules and re-use
 
 Two operation modes:
 
@@ -61,7 +61,7 @@ Data format, processing infrastructure (Hyperspy and such), data processing rout
 - Use the framework to set up highly automated, scripted experiments
 - Link simulation and experiment
 
-### Data reduction
+# Data reduction
 
 The data rates will be IMMENSE when fast high-resolution detectors are used. Data formats that allow _efficient_ reduction of the raw data size will be very beneficial and cost-effective. _Options to reduce the data rate include perhaps:_
 
@@ -83,7 +83,7 @@ The data rates will be IMMENSE when fast high-resolution detectors are used. Dat
 
 Requirements for a &quot;special&quot; format: Efficient to generate and write from detector data, efficient to transform to an input format suitable for other software packages and software libraries that are used for (S)TEM data, efficient to generate from output data of other software packages and software libraries, suitable high-quality reading and writing libraries are widely available (or at least easy to implement) under FRAND terms for the programming languages and frameworks we want to support.
 
-### File format
+# File format
 
 What data will be combined in one file? In which situations are separate files better?
 
@@ -113,7 +113,7 @@ Types of experiment to consider:
   - _How does DM handle it today? Is that working out well?_
   - _Directory structure probably best. Let the native file system handle parallel reads and writes and deal with fragmentation. Data files correspond to a simple,well-defined experimental unit, such as a scan._
 
-#### What data is relevant
+## What data is relevant
 
 - User data
   - Who, when, where
@@ -202,7 +202,7 @@ Types of experiment to consider:
 - Validity and consistency check, &quot;sealing&quot; of data sets
   - http://www.xml.com/pub/a/2001/08/08/xmldsig.html
 
-#### Conclusion: It needs to be a versatile, modular, extendable format!
+## Conclusion: It needs to be a versatile, modular, extendable format!
 
 - Needs an organization similar to W3C that curates the standard
   - _International Federation of Electron Microscopy Societies? Currently only organizing conferences; Vendors not involved yet._ __ _would need some changes there to be capable of this!_
@@ -250,7 +250,7 @@ Types of experiment to consider:
   - [https://en.wikipedia.org/wiki/RELAX\_NG](https://en.wikipedia.org/wiki/RELAX_NG)
   - https://en.wikipedia.org/wiki/Document\_Structure\_Description
 
-### User interface
+# User interface
 
 The data acquisition, flow control and user interfaces can coexist in parallel on the same computer. In particular, data acquisition continues smoothly even when the user interface creates heavy system load due to, for example, processing for live visual feedback.
 
@@ -262,7 +262,7 @@ Frequent crashes and unexpected events can be expected, in particular in the beg
 
 Users will leave the system running unobserved for longer acquisitions. Therefore the system can alert users of significant events (configurable) in various ways (e-mail, visual signals, audio signals, SMS, interface to other equipment monitoring systems, …).
 
-#### Live monitor
+## Live monitor
 
 Users need to see immediately what each detector is recording so that they can be sure the data is OK.
 
@@ -280,7 +280,7 @@ Data to monitor is not limited to pixelated STEM data, but can include any data 
 
 Additional monitors, such as specifics of the drift compensation, can be displayed.
 
-#### Instrument control
+## Instrument control
 
 Scan regions can be selected visually from an overview scan.
 
@@ -304,7 +304,7 @@ The system should give an estimate of the expected file size and checks for avai
 
 TODO
 
-#### Scripting, automation, extensions
+## Scripting, automation, extensions
 
 Experiments can be automated with a suitable scripting environment.
 
@@ -320,13 +320,13 @@ High-performance computing should probably happen in subroutines to handle the h
 
 Users will frequently add or modify data acquisition, data analysis and display routines. Therefore such routines can be implemented and/or added as modules with a clean, well-documented and (later) stable API as &quot;low-level&quot; compiled routines as well as scripted macros that combine pre-existing low-level routines. The programming environment/programming model for such modules friendly towards less-experienced developers (no assembly or other &quot;weird&quot; stuff) and is robust against typical programming errors (memory management problems, pointer issues, buffer overruns and such). It should allow writing cross-platform code for the supported platforms. The modules can be added or modified without recompiling the entire software. The software runs stable even if such a module malfunctions. As long as a module is not actively used, its presence does not compromise other modules.
 
-#### Data analysis
+## Data analysis
 
 Processing results should be saved together with information about the input data, software versions and processing steps that lead to the result.
 
 What about Jupyter, iphyton and such? Standardized enough to live separately from specific python versions? Backward and forward compatibility of files! Suitable for archival, open 50 years later!
 
-### Application Programming Interface
+# Application Programming Interface
 
 Code can be re-used between different systems without change.  User interface and scripting use high-level commands that are abstracted from hardware. Exceptions for special hardware capabilities, but should be clearly separate from standard functions! --> &quot;general&quot; API and &quot;specific&quot; API separated. Functions may move from &quot;specific&quot; to &quot;standard&quot; as the standard evolves.  Perhaps different levels, like in SVG or CSS?
 
