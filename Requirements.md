@@ -14,6 +14,8 @@ Some research groups have existing code and file formats for pixelated STEM. TOD
 
 [https://github.com/pycrystem/pycrystem](https://github.com/pycrystem/pycrystem)
 
+[https://github.com/pycroscopy/pycroscopy](https://github.com/pycroscopy/pycroscopy)
+
 [http://prism-em.com/](http://prism-em.com/)
 
 [**https://docs.google.com/document/d/1cFLMqETci3MMzU8NDCySzRNZrL\_IXm5l51Rz3kqzW-Q/edit**](https://docs.google.com/document/d/1cFLMqETci3MMzU8NDCySzRNZrL_IXm5l51Rz3kqzW-Q/edit)
