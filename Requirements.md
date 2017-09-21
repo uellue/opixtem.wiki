@@ -12,7 +12,7 @@ Dynamic field of research. The goal of the project is to enable applications tha
 
 Some research groups have existing code and file formats for pixelated STEM. TODO overview
 
-[https://fast_pixelated_detectors.gitlab.io/fpd_live_imaging/]
+[https://fast_pixelated_detectors.gitlab.io/fpd_live_imaging/](https://fast_pixelated_detectors.gitlab.io/fpd_live_imaging/)
 
 [https://github.com/pycrystem/pycrystem](https://github.com/pycrystem/pycrystem)
 
