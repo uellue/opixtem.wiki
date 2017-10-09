@@ -60,6 +60,7 @@ Data format, processing infrastructure (Hyperspy and such), data processing rout
 - Implement the device API in a 3rd party device driver independently of the project _Vendors can support the framework without opening their device driver code, just by providing a binary driver_
 - Use the framework to set up highly automated, scripted experiments
 - Link simulation and experiment
+- Give and receive academic credits for software implementation and use: Generate citable, peer-reviewed publications where possible and cite where applicable. https://www.software.ac.uk/which-journals-should-i-publish-my-software
 
 # Data reduction
 
