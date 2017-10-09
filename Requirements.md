@@ -148,9 +148,13 @@ The software should be designed for high efficiency so that it runs on older, ch
 
 It should make full use of the capabilities of multicore processors, large memory, GPUs and other accelerators, but run on a plain run-off-the-mill laptop, i.e. no hard dependency on specific hardware.
 
-https://dask.pydata.org/en/latest/
-https://support.hdfgroup.org/HDF5/doc/Advanced/Chunking/index.html
-https://support.hdfgroup.org/HDF5/PHDF5/
+[https://dask.pydata.org/en/latest/](https://dask.pydata.org/en/latest/)
+[https://support.hdfgroup.org/HDF5/doc/Advanced/Chunking/index.html](https://support.hdfgroup.org/HDF5/doc/Advanced/Chunking/index.html)
+[https://support.hdfgroup.org/HDF5/PHDF5/](https://support.hdfgroup.org/HDF5/PHDF5/)
+[https://mathema.tician.de/software/pycuda/](https://mathema.tician.de/software/pycuda/)
+[https://scikit-cuda.readthedocs.io/en/latest/](https://scikit-cuda.readthedocs.io/en/latest/)
+
+Or OpenCL analogs to make it more portable?
 
 # Testing, Installation And Service
 
