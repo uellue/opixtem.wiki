@@ -84,6 +84,9 @@ The data rates will be IMMENSE when fast high-resolution detectors are used. Dat
 
 Requirements for a &quot;special&quot; format: Efficient to generate and write from detector data, efficient to transform to an input format suitable for other software packages and software libraries that are used for (S)TEM data, efficient to generate from output data of other software packages and software libraries, suitable high-quality reading and writing libraries are widely available (or at least easy to implement) under FRAND terms for the programming languages and frameworks we want to support.
 
+https://support.hdfgroup.org/HDF5/doc/Advanced/Chunking/index.html
+https://support.hdfgroup.org/HDF5/PHDF5/
+
 # File format
 
 What data will be combined in one file? In which situations are separate files better?
@@ -232,6 +235,7 @@ Types of experiment to consider:
   - _http://hyperspy.org/hyperspy-doc/current/user\_guide/metadata\_structure.html_
   - _(_ [_http://www.ccpem.ac.uk/mrc\_format/mrc\_format.php_](http://www.ccpem.ac.uk/mrc_format/mrc_format.php) _-- only as BLOB, a bit specific and unflexible IMO)_
   - [_https://github.com/pycroscopy/pycroscopy_](https://github.com/pycroscopy/pycroscopy)
+  - _[http://download.nexusformat.org/doc/html/introduction.html#nexus-introduction](http://download.nexusformat.org/doc/html/introduction.html#nexus-introduction)_
 - Allow embedding of popular data formats as BLOBs IF they are openly documented (ideally standardized), and high-quality reading and writing libraries can be made available under FRAND terms.
   - http://www.ccpem.ac.uk/mrc\_format/mrc\_format.php
   - How to handle metadata? Avoid double data or at least ensure that embedded metadata and external metadata related to embedded BLOBs are the same / compatible (it gets interesting with units and whatnot – consistency check should be part of test suite
