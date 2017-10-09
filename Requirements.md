@@ -14,6 +14,8 @@ Some research groups have existing code and file formats for pixelated STEM. TOD
 
 [https://fast_pixelated_detectors.gitlab.io/fpd_live_imaging/](https://fast_pixelated_detectors.gitlab.io/fpd_live_imaging/)
 
+[https://fast_pixelated_detectors.gitlab.io/merlin_interface/](https://fast_pixelated_detectors.gitlab.io/merlin_interface/)
+
 [https://github.com/pycrystem/pycrystem](https://github.com/pycrystem/pycrystem)
 
 [https://github.com/pycroscopy/pycroscopy](https://github.com/pycroscopy/pycroscopy)
@@ -90,7 +92,11 @@ Other useful SW?
 
 [http://www.nion.com/swift/](http://www.nion.com/swift/)
 
-http://pandas.pydata.org/pandas-docs/stable/
+[https://github.com/nion-software](https://github.com/nion-software)
+[https://github.com/nion-software/nionswift](https://github.com/nion-software/nionswift)
+[http://nionswift.readthedocs.io/en/stable/](http://nionswift.readthedocs.io/en/stable/)
+
+[http://pandas.pydata.org/pandas-docs/stable/](http://pandas.pydata.org/pandas-docs/stable/)
 
 The software controls scan generators, cameras, other detectors and the microscope when it is used for acquisition. TODO list of hardware to support.
 
@@ -141,6 +147,10 @@ _Data processing and visualization should give an immediate visual feedback._
 The software should be designed for high efficiency so that it runs on older, cheaper hardware, if possible.
 
 It should make full use of the capabilities of multicore processors, large memory, GPUs and other accelerators, but run on a plain run-off-the-mill laptop, i.e. no hard dependency on specific hardware.
+
+https://dask.pydata.org/en/latest/
+https://support.hdfgroup.org/HDF5/doc/Advanced/Chunking/index.html
+https://support.hdfgroup.org/HDF5/PHDF5/
 
 # Testing, Installation And Service
 
