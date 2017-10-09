@@ -161,6 +161,7 @@ Types of experiment to consider:
     - Should probably use existing format of common simulation or refinement package
     - Highly relevant for automated processing of TEM data (phase mapping, strain mapping and such): We need to feed the models with the right preconditions!
     - _Crystallographic Information Framework:_ [_http://www.iucr.org/resources/cif_](http://www.iucr.org/resources/cif) _http://it.iucr.org/Ga/contents/_
+    - _[https://wiki.fysik.dtu.dk/ase/](https://wiki.fysik.dtu.dk/ase/)_
     - [_http://tcmp.ph.unimelb.edu.au/mustem/dist/muSTEM\_v4.8\_manual.pdf_](http://tcmp.ph.unimelb.edu.au/mustem/dist/muSTEM_v4.8_manual.pdf) _--&gt; &quot;xtl&quot; input format_
     - _Cerius2 Modeling Environment?_ [_http://www.chem.cmu.edu/courses/09-560/docs/msi/modenv/D\_Files.html_](http://www.chem.cmu.edu/courses/09-560/docs/msi/modenv/D_Files.html)
     - _Profex? http://profex.doebelin.org/wp-content/uploads/2015/02/Lesson-4-Crystal-structure-files.pdf_
