@@ -156,6 +156,10 @@ It should make full use of the capabilities of multicore processors, large memor
 [https://mathema.tician.de/software/pycuda/](https://mathema.tician.de/software/pycuda/)
 [https://scikit-cuda.readthedocs.io/en/latest/](https://scikit-cuda.readthedocs.io/en/latest/)
 [http://mpi4py.scipy.org/docs/](http://mpi4py.scipy.org/docs/)
+[http://eprints.maynoothuniversity.ie/8851/](http://eprints.maynoothuniversity.ie/8851/)
+[http://iopscience.iop.org/article/10.1088/1748-0221/11/12/C12023/meta](http://iopscience.iop.org/article/10.1088/1748-0221/11/12/C12023/meta)
+[http://iopscience.iop.org/article/10.1088/1748-0221/11/02/P02007/meta](http://iopscience.iop.org/article/10.1088/1748-0221/11/02/P02007/meta)
+
 
 Or OpenCL analogs to make it more portable?
 Der
