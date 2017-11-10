@@ -15,6 +15,7 @@ The software will be developed as a collaborative, distributed Open Source proje
 The platform and applications based on it will be adopted by end users for practical application of pixelated STEM.
 
 Software vendors can use the platform as a starting point to develop customized solutions.
+--> We need reasonable, predictable behavior with respect to compliance. On the one hand, we should work towards bringing partners and users in license compliance. On the other hand, we can never behave like copyright trolls. [https://lwn.net/Articles/721458/](https://lwn.net/Articles/721458/)
 
 Hardware vendors can use the platform to create software solutions for their hardware.
 
@@ -84,8 +85,8 @@ The data rates will be IMMENSE when fast high-resolution detectors are used. Dat
 
 Requirements for a &quot;special&quot; format: Efficient to generate and write from detector data, efficient to transform to an input format suitable for other software packages and software libraries that are used for (S)TEM data, efficient to generate from output data of other software packages and software libraries, suitable high-quality reading and writing libraries are widely available (or at least easy to implement) under FRAND terms for the programming languages and frameworks we want to support.
 
-https://support.hdfgroup.org/HDF5/doc/Advanced/Chunking/index.html
-https://support.hdfgroup.org/HDF5/PHDF5/
+[https://support.hdfgroup.org/HDF5/doc/Advanced/Chunking/index.html](https://support.hdfgroup.org/HDF5/doc/Advanced/Chunking/index.html)
+[https://support.hdfgroup.org/HDF5/PHDF5/](https://support.hdfgroup.org/HDF5/PHDF5/)
 
 # File format
 
