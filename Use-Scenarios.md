@@ -166,6 +166,7 @@ Types of experiment to consider:
     - [_http://tcmp.ph.unimelb.edu.au/mustem/dist/muSTEM\_v4.8\_manual.pdf_](http://tcmp.ph.unimelb.edu.au/mustem/dist/muSTEM_v4.8_manual.pdf) _--&gt; &quot;xtl&quot; input format_
     - _Cerius2 Modeling Environment?_ [_http://www.chem.cmu.edu/courses/09-560/docs/msi/modenv/D\_Files.html_](http://www.chem.cmu.edu/courses/09-560/docs/msi/modenv/D_Files.html)
     - _Profex? http://profex.doebelin.org/wp-content/uploads/2015/02/Lesson-4-Crystal-structure-files.pdf_
+    - _Hierarchical metadata describing state-of-the-art electronic-structure calculations [https://www.nature.com/articles/s41524-017-0048-5]_
   - Which standards exist here for lab data management?
 - Microscope and detector identifiers
   - Type
@@ -238,6 +239,7 @@ Types of experiment to consider:
   - _(_ [_http://www.ccpem.ac.uk/mrc\_format/mrc\_format.php_](http://www.ccpem.ac.uk/mrc_format/mrc_format.php) _-- only as BLOB, a bit specific and unflexible IMO)_
   - [_https://github.com/pycroscopy/pycroscopy_](https://github.com/pycroscopy/pycroscopy)
   - _[http://download.nexusformat.org/doc/html/introduction.html#nexus-introduction](http://download.nexusformat.org/doc/html/introduction.html#nexus-introduction)_
+  - _Hierarchical metadata describing state-of-the-art electronic-structure calculations [https://www.nature.com/articles/s41524-017-0048-5]_
 - Allow embedding of popular data formats as BLOBs IF they are openly documented (ideally standardized), and high-quality reading and writing libraries can be made available under FRAND terms.
   - http://www.ccpem.ac.uk/mrc\_format/mrc\_format.php
   - How to handle metadata? Avoid double data or at least ensure that embedded metadata and external metadata related to embedded BLOBs are the same / compatible (it gets interesting with units and whatnot – consistency check should be part of test suite
