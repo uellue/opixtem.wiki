@@ -22,7 +22,7 @@ Some research groups have existing code and file formats for pixelated STEM. TOD
 
 [http://prism-em.com/](http://prism-em.com/)
 
-[http://bio3d.colorado.edu/SerialEM/]
+(http://bio3d.colorado.edu/SerialEM/)
 
 Data management: [http://diamondlightsource.github.io/SynchWeb/](http://diamondlightsource.github.io/SynchWeb/)
 
