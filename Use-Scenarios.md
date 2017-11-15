@@ -291,6 +291,8 @@ Additional monitors, such as specifics of the drift compensation, can be display
 
 ## Instrument control
 
+Access to control interfaces: [http://bio3d.colorado.edu/SerialEM/]
+
 Scan regions can be selected visually from an overview scan.
 
 The typical sequence is
@@ -316,6 +318,8 @@ TODO
 ## Scripting, automation, extensions
 
 Experiments can be automated with a suitable scripting environment.
+
+Interfaces: [http://bio3d.colorado.edu/SerialEM/]
 
 The final goal is a scripting environment that can control all aspects of an EM experiment, directly or indirectly. That means any environment needs to be flexible and extensible enough to support this goal.
 
