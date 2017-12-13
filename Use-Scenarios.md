@@ -339,6 +339,8 @@ Processing results should be saved together with information about the input dat
 
 What about Jupyter, iphyton and such? Standardized enough to live separately from specific python versions? Backward and forward compatibility of files! Suitable for archival, open 50 years later!
 
+Inspiration: FOCUS https://doi.org/10.1016/j.jsb.2017.03.007
+
 # Application Programming Interface
 
 Code can be re-used between different systems without change.  User interface and scripting use high-level commands that are abstracted from hardware. Exceptions for special hardware capabilities, but should be clearly separate from standard functions! --> &quot;general&quot; API and &quot;specific&quot; API separated. Functions may move from &quot;specific&quot; to &quot;standard&quot; as the standard evolves.  Perhaps different levels, like in SVG or CSS?
