@@ -28,6 +28,8 @@ Data management: [http://diamondlightsource.github.io/SynchWeb/](http://diamondl
 
 [**https://docs.google.com/document/d/1cFLMqETci3MMzU8NDCySzRNZrL\_IXm5l51Rz3kqzW-Q/edit**](https://docs.google.com/document/d/1cFLMqETci3MMzU8NDCySzRNZrL_IXm5l51Rz3kqzW-Q/edit)
 
+Integrates with Australian cloud platform: MyTardis, Galaxy, CVL https://www.massive.org.au/cvl
+
 **File format stuff**
 
 EMD file format - specific flavour of HDF5, designed to store experiment and simulated data.  Viewer written in c++ / qt.  Some codes to read and write EMD in python and Matlab are available, but since all EMD files are valid HDF5, any modern programming language can already read these files.  Primarily maintained by Colin, Phil, Florian.  This format is primarily for tomography, 4D-STEM and multi-dimensional STEM simulations.
@@ -45,6 +47,8 @@ HDF5: check out the [H5PY](http://www.h5py.org/) module in python
 HDF5: HDF5 group [website](https://support.hdfgroup.org/HDF5/)
 
 HDF5: The [HDFview program](https://support.hdfgroup.org/products/java/release/download.html) is very useful for looking at HDF5 and EMD datasets with a graphical user interface. In the Binary Distributions section download the HDFView+Object 2.13 installer for your platform (windows, Mac, etc.). For windows pay attention to the note in the yellow box or the program might not work correctly.
+
+Example for Open Data: http://ammrf-dev-space.intersect.org.au/ --> support similar workflows for 4D STEM data
 
 **Data preprocessing**
 
