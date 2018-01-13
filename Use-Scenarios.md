@@ -261,6 +261,8 @@ Types of experiment to consider:
 
 # User interface
 
+Existing GUI for hyperspectral data based on ImageJ: http://spectrumimager.com/ -- unfortunately incompatible (non-commercial) license. Similar tools for pixelated STEM exists from the same group, but doesn't seem to be online.
+
 The data acquisition, flow control and user interfaces can coexist in parallel on the same computer. In particular, data acquisition continues smoothly even when the user interface creates heavy system load due to, for example, processing for live visual feedback.
 
 The system should be robust against malfunctions and continue, for example, data acquisition in the event that the display routines encounter an unexpected error, freeze or crash. _Comment: The code will be constant work in progress, programming errors and unexpected events in various subsystems can be expected on a regular basis._
